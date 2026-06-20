@@ -1,0 +1,30 @@
+\documentclass{article}
+
+\input{latexlistingsstyle.tex} 
+
+\title{LaTeX in LaTeX with the Listings Package}
+
+\author{Chris Webb / LaTeX Snippets}
+
+\begin{document}
+
+\maketitle
+
+\begin{lstlisting}[caption={A few samples of LaTeX},label=samples,captionpos=b]
+% a bit of trigonometry
+\begin{equation}
+    \begin{split}
+        x = \cos\theta \\
+        y = \sin\theta
+    \end{split}
+\end{equation}
+
+% a few fruits
+\begin{itemize}
+    \item Apple
+    \item Strawberry
+    \item Grape
+\end{itemize}
+\end{lstlisting}
+
+\end{document}
